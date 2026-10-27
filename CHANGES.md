@@ -1,5 +1,13 @@
 # Changes
 
+## 0.0.11 (2026-10-26)
+
+Minor maintenance release
+
+### Changed
+
+- Dependency updates
+
 ## 0.0.10 (2026-05-12)
 
 Minor maintenance release
